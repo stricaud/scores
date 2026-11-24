@@ -10,4 +10,4 @@
 # Move this on purpose, when gscore has changed something worth redrawing the
 # shelf for, and push; the build does the rest. A line starting with # is a
 # comment; the first line that is not is the revision.
-503f2ff46f2736c4c80d79805c216968171048fc
+c4c06133320a5fc056c46f6f771bd08df515b94e
